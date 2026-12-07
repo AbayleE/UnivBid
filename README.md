@@ -2,7 +2,7 @@
 
 A marketplace prototype where university students list and browse campus essentials.
 
-**Live demo:** _add your Firebase Hosting URL here after deploying_
+**Live demo:** https://bidsphere-a55b1.web.app
 
 ## Features
 
@@ -164,8 +164,6 @@ firebase.json          Firebase deploy configuration
 - Bidding: an `auctions` collection with a server-side bid endpoint
 - Continuous integration and Firestore rules tests against the emulator
 - A sweep for reservations whose `checkout.session.expired` webhook never arrived
-
-**Live demo:** https://bidsphere-a55b1.web.app
 
 ## License
 
