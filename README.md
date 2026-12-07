@@ -165,6 +165,8 @@ firebase.json          Firebase deploy configuration
 - Continuous integration and Firestore rules tests against the emulator
 - A sweep for reservations whose `checkout.session.expired` webhook never arrived
 
+**Live demo:** https://bidsphere-a55b1.web.app
+
 ## License
 
 This project is for educational and portfolio demonstration purposes.
